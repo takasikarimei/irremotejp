@@ -1,0 +1,25 @@
+# 署名鍵・秘密情報（絶対にコミットしない）
+*.keystore
+*.jks
+*.p12
+*.pem
+key.properties
+local.properties
+.env
+.keystore-pass
+
+# ビルド生成物
+build/
+dist/
+*.apk
+*.aab
+*.dex
+*.class
+
+# ローカルに置いたAndroid SDKプラットフォーム等
+tools/
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
